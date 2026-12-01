@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Register</title>
+    <link rel="stylesheet" href="../css/login_style.css">
+    <link rel="icon" href="../images/logo.png">
+</head>
+
+<body>
+   <div class="container" id="login-container">
+       <h2>Login</h2>
+       <form id="login-form">
+           <div class="form-group">
+               <label for="username">Email</label>
+               <input type="text" id="username" name="username" required>
+               <span class="error" id="username-error"></span>
+           </div>
+           <div class="form-group">
+               <label for="password">Password</label>
+               <input type="password" id="password" name="password" required>
+               <span class="error" id="password-error"></span>
+           </div>
+           <button type="submit">Login</button>
+       </form>
+       <div class="link">
+           <p>Don't have an account? <a onclick="showRegister()">Sign up</a></p>
+       </div>
+   </div>
+
+
+   <div class="container" id="register-container" style="display: none;">
+       <h2>Register</h2>
+       <form id="register-form">
+           <div class="form-group">
+               <label for="new-username">Email</label>
+               <input type="text" id="new-username" name="new-username" required>
+               <span class="error" id="new-username-error"></span>
+           </div>
+           <div class="form-group">
+               <label for="new-password">Password</label>
+               <input type="password" id="new-password" name="new-password" required>
+               <span class="error" id="new-password-error"></span>
+           </div>
+           <button type="submit">Sign Up</button>
+       </form>
+       <div class="link">
+           <p>Already have an account? <a onclick="showLogin()">Login</a></p>
+       </div>
+   </div>
+
+   <script src="../javascript/login.js"></script>
+</body>
+</html>
+
+
+
+

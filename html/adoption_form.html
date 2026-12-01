@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Form</title>
+    <link rel="stylesheet" href="../css/adoption_form_style.css">
+    <link rel="icon" href="../images/logo.png">
+</head>
+<body>
+    <header>
+        <a href="../html/home.html" class="logo">
+            <img src="../images/logo.png" alt="logo">
+            <span>Winter Pet Adoption Centre</span>
+        </a>
+    </header>
+    
+    <nav>
+        <table>
+          <tr>
+            <td><a href="../html/home.html">Home</a></td>
+            <td><a href="../html/pets.html">Meet Our Pets</a></td>
+            <td><a href="../html/faq.html">FAQ</a></td>
+            <td><a href="../html/contact.html">Contact Us</a></td>
+            <td><a href="../html/about_us.html">Meet Our Team</a></td>
+          </tr>
+        </table>
+    </nav>
+
+    <div class="contact-container">
+        <h1>Adoption Form</h1>
+        <p>Fill in your details and we will contact you as soon as possible</p>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John">
+                <div class="error" id="firstNameError"></div>
+            </div>
+            <div class="form-group">
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe">
+                <div class="error" id="lastNameError"></div>
+            </div>
+            <div class="form-group">
+                <label for="phoneNumber">Phone:</label>
+                <div class="phone-group">
+                    <select id="countryCode" name="countryCode">
+                        <option value="+60">+60 (Malaysia)</option>
+                        <option value="+1">+1 (US/Canada)</option>
+                        <option value="+44">+44 (UK)</option>
+                        <option value="+91">+91 (India)</option>
+                        <option value="+62">+62 (Indonesia)</option>
+                        <option value="+61">+61 (Australia)</option>
+                        <option value="+81">+81 (Japan)</option>
+                        <option value="+86">+86 (China)</option>
+                        <option value="+33">+33 (France)</option>
+                        <option value="+49">+49 (Germany)</option>
+                        <option value="+7">+7 (Russia)</option>
+                    </select>
+                    <input type="text" id="phoneNumber" name="phoneNumber" placeholder="123456789">
+                </div>
+                <div class="error" id="phoneError"></div>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="johndoe@gmail.com">
+                <div class="error" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="adoption">I Want to Adopt:</label>
+                <div class="phone-group">
+                    <select id="adoption" name="adoption">
+                        <option>Goldie</option>
+                        <option>Winter</option>
+                        <option>Pie</option>
+                        <option>Bagel</option>
+                        <option>Cookie</option>
+                        <option>Simon</option>
+                        <option>Liu Liu</option>
+                        <option>Snow</option>
+                        <option>Luxy</option>
+                    </select>
+                </div>
+                <div class="error" id="phoneError"></div>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="../javascript/adoption_form.js"></script>
+</body>
+</html>
