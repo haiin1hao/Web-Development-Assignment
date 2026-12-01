@@ -4,10 +4,6 @@ A responsive pet adoption website with a soft winter theme, built as a group pro
 
 🔗 **Live site:** [View website](https://YOUR-USERNAME.github.io/REPO-NAME/)
 
-![Homepage screenshot](screenshots/home.png)
-
----
-
 ## About
 Winter Pet Adoption Centre helps people in the Subang Jaya area find and adopt well-cared-for pets. The design is simple and welcoming, so users of all ages can browse pets and get in touch easily.
 
