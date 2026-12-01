@@ -37,7 +37,7 @@ function validateForm(event) {
 
     if (valid) {
         if (confirm("Form submitted successfully! Do you want to go back to the homepage?")) {
-            window.location.href = "home.html"; 
+            window.location.href = "index.html"; 
         }
     }
 }

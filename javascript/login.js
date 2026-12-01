@@ -52,7 +52,7 @@ function validateEmail(email) {
 
            // If both email and password are valid, submit the form or perform other actions
            alert('Login successful! Redirecting to homepage...');
-           window.location.href = '../html/home.html'; // Replace with your actual homepage URL
+           window.location.href = '../html/index.html'; // Replace with your actual homepage URL
        });
 
 
@@ -87,7 +87,7 @@ function validateEmail(email) {
 
            // If both email and password are valid, submit the form or perform other actions
            alert('Registration successful! Redirecting to homepage...');
-           window.location.href = '../html/home.html'; // Replace with your actual homepage URL
+           window.location.href = '../html/index.html'; // Replace with your actual homepage URL
        });
 
 

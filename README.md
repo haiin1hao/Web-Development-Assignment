@@ -34,4 +34,4 @@ Winter Pet Adoption Centre helps people in the Subang Jaya area find and adopt w
 
 ## How to Run
 1. Clone or download this repository
-2. Open `home.html` in your browser
+2. Open `index.html` in your browser
