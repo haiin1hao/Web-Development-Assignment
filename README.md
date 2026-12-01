@@ -19,7 +19,6 @@ Winter Pet Adoption Centre helps people in the Subang Jaya area find and adopt w
 - HTML5
 - CSS3 (Flexbox, Media Queries)
 - JavaScript
-- Figma (logo and layout drafts)
 
 ## Key Technical Work
 - **Responsive layout:** used a CSS media query (`max-width: 768px`) so content boxes switch from rows to a single column on smaller screens.
